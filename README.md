@@ -46,11 +46,3 @@ Through these projects, I have actively applied and practiced the following conc
 *   **Algorithms:** Random Forest, XGBoost, KMeans Clustering.
 
 ---
-
-## 🛠️ How to Use
-
-To run any of these notebooks locally on your machine:
-
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/your-username/kaggle-portfolio.git](https://github.com/your-username/kaggle-portfolio.git)
